@@ -1,6 +1,6 @@
 # Hi, I'm Diksha Verma
 
-**Full-Stack Developer | Frontend Focus: React.js & JavaScript (ES6+)**
+**Full-Stack Developer**
 
 MCA candidate at Thapar Institute of Engineering and Technology with hands-on full-stack development experience through an internship and software projects. I enjoy building responsive, reusable React interfaces and connecting them to robust APIs, backend services, and databases.
 
@@ -74,3 +74,4 @@ CGPA: 7.97
 
 - GitHub: [@V-Diksha](https://github.com/V-Diksha)
 - Email: [vdiksha812@gmail.com](mailto:vdiksha812@gmail.com)
+- linkedin: [diksha-verma-a13881329](https://www.linkedin.com/in/diksha-verma-a13881329/)
